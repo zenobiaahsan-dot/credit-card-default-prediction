@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+UCI_Credit_Card.csv
